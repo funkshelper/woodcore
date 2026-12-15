@@ -13,6 +13,13 @@ This branch's build notes target OpenSSL 1.1. For OpenSSL 1.0.x, see [woodcore-o
 - [Build for Windows](doc/build-windows.md)
 - [Contributing](CONTRIBUTING.md) and [developer notes](doc/developer-notes.md)
 
+## Project resources
+
+- [Woodcoin.info](https://woodcoin.info/), the Woodcoin (LOG) resource hub
+- [Twigchain](https://twigchain.com/), a Woodcoin block explorer
+- [Woodcoin whitepaper on viXra](https://vixra.org/abs/1602.0033)
+- [Original BitcoinTalk announcement and discussion](https://bitcointalk.org/index.php?topic=831003.0)
+
 ## Elsewhere in the project
 
 - [Woodcoin](https://github.com/funkshelper/woodcoin) contains the long-running full node and Qt wallet.
